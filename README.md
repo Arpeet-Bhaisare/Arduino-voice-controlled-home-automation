@@ -19,7 +19,7 @@ The project was developed as a Major Project for the Bachelor of Technology degr
 
 ### Block Diagram
 
-![Block Diagram](images/block-diagram.png)
+![Block Diagram](images/circuit-diagram.png)
 
 ### Circuit Diagram
 
